@@ -1,0 +1,19 @@
+SAMET AMBALAJ V4 - YONETIM + MUSTERI PORTALI
+
+Personel girisi:
+- Varsayilan yonetici PIN: 1234
+
+Musteri girisi:
+- Yonetici uygulamasinda Musteriler bolumunden musteri ekleyin.
+- Musteri icin 4-6 haneli PIN belirleyin.
+- Giris ekraninda "Musteri Girisi" secilir.
+- Musteri urunleri gorur, sepete ekler, siparis verir ve siparis durumunu takip eder.
+
+Yonetici:
+- "Musteri Siparisleri" ekraninda yeni siparisleri gorur.
+- Durum: Yeni > Onaylandi > Hazirlaniyor > Aracta > Teslim Edildi
+- Teslim Edildi yapildiginda siparis satis/cariye islenir ve stok dusurulur.
+
+ONEMLI:
+Bu paket su anda tarayici localStorage ile calisir. Farkli telefonlarin ayni veriyi canli gormesi icin
+bir sonraki asamada ortak bulut veritabani/API baglantisi gerekir.

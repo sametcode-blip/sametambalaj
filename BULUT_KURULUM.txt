@@ -1,0 +1,21 @@
+SAMET AMBALAJ V4 CLOUD - SUPABASE BAĞLANTISI
+
+1. Supabase'te yeni proje oluşturun.
+2. SQL Editor'e girin.
+3. SUPABASE_KURULUM.sql dosyasının tamamını çalıştırın.
+4. Supabase > Project Settings > API bölümünden:
+   - Project URL
+   - anon public key
+   bilgilerini alın.
+5. Samet Ambalaj uygulamasında:
+   Ayarlar / Yedek > Bulut Bağlantısı (Supabase)
+   alanına URL ve anon key'i girin.
+6. "Bağlantıyı Test Et" butonuna basın.
+7. İlk cihazda "Yerel Verileri Buluta Gönder" deyin.
+8. Diğer cihazlarda aynı URL ve key'i girip "Buluttan Verileri Çek" deyin.
+
+Bu sürüm 30 saniyede bir otomatik senkronizasyon yapar ve internet tekrar geldiğinde yeniden eşitler.
+
+GÜVENLİK NOTU:
+Bu paket çalışır bir prototip bulut senkronizasyonu içerir. Gerçek müşteri kullanımı için sonraki aşamada
+Supabase Auth + kullanıcı bazlı RLS kuralları önerilir; böylece her müşteri yalnızca kendi verisini görür.
